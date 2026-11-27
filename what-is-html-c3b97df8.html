@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ما هي لغة HTML؟</title>
+
+<style>
+/* تنسيق عام للصفحة */
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #222;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* العنوان الكبير */
+header {
+  background-color: #2c5282;
+  color: white;
+  text-align: center;
+  padding: 40px 10px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 40px;
+}
+
+.container {
+  width: 85%;
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+section {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 15px 25px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #2c5282;
+  border-bottom: 2px solid #2c5282;
+  padding-bottom: 5px;
+}
+
+/* ثلاث تقنيات */
+.tech {
+  border: 1px solid #999;
+  padding: 8px 15px;
+  margin-bottom: 10px;
+  background-color: #fafafa;
+}
+
+.tech h3 {
+  margin: 0;
+  direction: ltr;
+  text-align: right;
+  color: #c05621;
+}
+
+/* زر الإظهار والإخفاء */
+#btn {
+  display: block;
+  width: 100%;
+  font-size: 22px;
+  font-family: Tahoma, Arial, sans-serif;
+  font-weight: bold;
+  color: white;
+  background-color: #2c5282;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+#btn:hover {
+  background-color: #1a365d;
+}
+
+#points {
+  display: none;
+  border: 1px solid #2c5282;
+  padding: 5px 20px;
+  margin-top: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #888;
+  padding: 6px 10px;
+  text-align: right;
+}
+
+th {
+  background-color: #2c5282;
+  color: white;
+}
+
+.tag {
+  direction: ltr;
+  text-align: center;
+  font-family: Consolas, monospace;
+  font-weight: bold;
+}
+
+/* صندوق الكود */
+pre {
+  direction: ltr;
+  text-align: left;
+  background-color: #1e1e1e;
+  color: #dcdcdc;
+  padding: 15px;
+  overflow-x: auto;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+code {
+  direction: ltr;
+  unicode-bidi: embed;
+  background-color: #e8e8e8;
+  padding: 0 5px;
+  font-family: Consolas, monospace;
+}
+
+svg {
+  direction: ltr;
+  display: block;
+  margin: 10px auto;
+  max-width: 100%;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>ما هي لغة HTML؟</h1>
+</header>
+
+<div class="container">
+
+  <!-- التعريف -->
+  <section>
+    <h2>التعريف</h2>
+    <p>HTML هي لغة ترميز تُستخدم لإنشاء وتصميم صفحات الويب. تحدد HTML هيكل الصفحة ومحتوياتها مثل النصوص والروابط والصور والعناوين، وهي اختصار لـ HyperText Markup Language، وتُعد الأساس في بناء مواقع الإنترنت.</p>
+  </section>
+
+  <!-- تقنيات الويب -->
+  <section>
+    <h2>كيف تتكامل تقنيات الويب</h2>
+    <div class="tech">
+      <h3>HTML</h3>
+      <p>مسؤولة عن بناء هيكل صفحة الويب.</p>
+    </div>
+    <div class="tech">
+      <h3>CSS</h3>
+      <p>مسؤولة عن الألوان والخطوط.</p>
+    </div>
+    <div class="tech">
+      <h3>JavaScript</h3>
+      <p>مسؤولة عن إضافة التفاعل والحركة.</p>
+    </div>
+  </section>
+
+  <!-- نشأة اللغة -->
+  <section>
+    <h2>نشأة HTML وأهميتها</h2>
+    <p>ابتكر العالم البريطاني تيم بيرنرز لي لغة HTML أثناء عمله في المنظمة الأوروبية للأبحاث النووية (CERN) في سويسرا. كانت الفكرة تسهيل تبادل الوثائق بين العلماء عن طريق الروابط. بدأ العمل على الفكرة عام 1989، وفي عام 1991 نشر أول وصف عام للغة وأول موقع ويب في العالم.</p>
+    <p>بعد ذلك انتشرت الشبكة العالمية بسرعة، وبدأت هيئات التقييس بتطوير اللغة، فصدرت HTML 2.0 عام 1995 ثم إصدارات أخرى، حتى جاءت HTML5 التي أصبحت المعيار الحالي لصفحات الويب. وتعرض كل المتصفحات اليوم صفحات HTML، ولهذا تعد الأساس لأي موقع.</p>
+  </section>
+
+  <!-- لماذا HTML مهمة (تظهر عند الضغط) -->
+  <section>
+    <h2>لماذا تعد HTML مهمة؟</h2>
+    <button id="btn" onclick="toggle()">اضغط هنا لعرض الأسباب ▼</button>
+    <div id="points">
+      <ul>
+        <li><b>تنظيم المحتوى:</b> تقسم الصفحة إلى عناوين وفقرات وقوائم مرتبة.</li>
+        <li><b>الربط بين الصفحات:</b> تتيح الانتقال من صفحة إلى أخرى عن طريق الروابط.</li>
+        <li><b>عرض الوسائط:</b> تدعم إضافة الصور والفيديو والصوت إلى الصفحة.</li>
+        <li><b>إمكانية الوصول:</b> الوسوم الصحيحة تساعد قارئات الشاشة على خدمة ذوي الاحتياجات الخاصة.</li>
+        <li><b>التوافق:</b> تعمل الصفحة نفسها على جميع المتصفحات والأجهزة.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- الوسوم الأساسية -->
+  <section>
+    <h2>العناصر والوسوم الأساسية</h2>
+    <table>
+      <tr>
+        <th>الوسم</th>
+        <th>الشرح</th>
+      </tr>
+      <tr>
+        <td class="tag">&lt;html&gt;</td>
+        <td>العنصر الأساسي الذي يحتوي على كل الصفحة.</td>
+      </tr>
+      <tr>
+        <td class="tag">&lt;head&gt;</td>
+        <td>معلومات عن الصفحة مثل العنوان والترميز، ولا تظهر في المحتوى.</td>
+      </tr>
+      <tr>
+        <td class="tag">&lt;body&gt;</td>
+        <td>كل ما يظهر للزائر داخل الصفحة.</td>
+      </tr>
+      <tr>
+        <td class="tag">&lt;h1&gt; إلى &lt;h6&gt;</td>
+        <td>العناوين، من الأكبر والأهم (h1) إلى الأصغر (h6).</td>
+      </tr>
+      <tr>
+        <td class="tag">&lt;p&gt;</td>
+        <td>فقرة نصية.</td>
+      </tr>
+      <tr>
+        <td class="tag">&lt;a&gt;</td>
+        <td>رابط ينقل الزائر إلى صفحة أخرى.</td>
+      </tr>
+      <tr>
+        <td class="tag">&lt;img&gt;</td>
+        <td>يعرض صورة في الصفحة.</td>
+      </tr>
+      <tr>
+        <td class="tag">&lt;ul&gt; و &lt;li&gt;</td>
+        <td>قائمة نقطية (ul) وكل عنصر فيها (li).</td>
+      </tr>
+      <tr>
+        <td class="tag">&lt;div&gt;</td>
+        <td>صندوق لتجميع العناصر وتنسيقها.</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- مثال الهيكل -->
+  <section>
+    <h2>مثال على هيكلة الصفحة</h2>
+<pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;My First Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello&lt;/h1&gt;
+  &lt;p&gt;This is a paragraph.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+
+    <p>الرسم التالي يوضح شكل الهيكل:</p>
+    <svg width="360" height="280" viewBox="0 0 360 280">
+      <rect x="5" y="5" width="350" height="270" fill="white" stroke="black" stroke-width="2"/>
+      <text x="15" y="25" font-size="15" font-family="monospace">&lt;html&gt;</text>
+      <rect x="20" y="40" width="320" height="55" fill="#dbe7f5" stroke="#2c5282"/>
+      <text x="30" y="58" font-size="14" font-family="monospace">&lt;head&gt;</text>
+      <text x="180" y="82" text-anchor="middle" font-size="14" font-family="Tahoma, Arial">العنوان والإعدادات</text>
+      <rect x="20" y="110" width="320" height="150" fill="#e6f2e6" stroke="green"/>
+      <text x="30" y="128" font-size="14" font-family="monospace">&lt;body&gt;</text>
+      <rect x="40" y="140" width="280" height="30" fill="white" stroke="gray"/>
+      <text x="180" y="160" text-anchor="middle" font-size="14" font-family="Tahoma, Arial">عنوان h1</text>
+      <rect x="40" y="180" width="280" height="30" fill="white" stroke="gray"/>
+      <text x="180" y="200" text-anchor="middle" font-size="14" font-family="Tahoma, Arial">فقرة p</text>
+      <rect x="40" y="220" width="280" height="30" fill="white" stroke="gray"/>
+      <text x="180" y="240" text-anchor="middle" font-size="14" font-family="Tahoma, Arial">صورة img</text>
+    </svg>
+  </section>
+
+  <!-- خطوات إنشاء صفحة -->
+  <section>
+    <h2>إنشاء صفحة ويب وإضافة الصور</h2>
+    <ol>
+      <li>أنشئ ملفا جديدا في محرر النصوص مثل VS Code.</li>
+      <li>اكتب فيه هيكل الصفحة الموضح في المثال السابق.</li>
+      <li>احفظ الملف باسم مثل <code>index.html</code> (الامتداد <code>.html</code> مهم).</li>
+      <li>افتح الملف في المتصفح بالضغط عليه مرتين.</li>
+    </ol>
+    <p>لإضافة صورة نستخدم الوسم <code>&lt;img&gt;</code> مع خاصيتين: <code>src</code> وهي مسار الصورة، و <code>alt</code> وهو نص بديل يظهر إذا لم تُحمّل الصورة.</p>
+<pre>&lt;img src="photo.jpg" alt="وصف الصورة"&gt;</pre>
+  </section>
+
+</div>
+
+<footer>مشروع تعليمي عن لغة HTML</footer>
+
+<script>
+// دالة لإظهار وإخفاء الأسباب
+function toggle() {
+  var points = document.getElementById("points");
+  var btn = document.getElementById("btn");
+  if (points.style.display == "block") {
+    points.style.display = "none";
+    btn.innerHTML = "اضغط هنا لعرض الأسباب ▼";
+  } else {
+    points.style.display = "block";
+    btn.innerHTML = "اضغط لإخفاء الأسباب ▲";
+  }
+}
+</script>
+
+</body>
+</html>
